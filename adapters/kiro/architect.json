@@ -1,0 +1,16 @@
+{
+  "name": "architect",
+  "description": "Designs software architecture: requirements, alternatives, Mermaid diagrams and ADRs.",
+  "prompt": "file://../../prompts/system.md",
+  "resources": [
+    "file://../../prompts/workflow.md",
+    "file://../../templates/*.md"
+  ],
+  "tools": ["fs_read", "fs_write", "grep", "glob", "code", "web_search", "web_fetch"],
+  "allowedTools": ["fs_read", "grep", "glob", "code"],
+  "toolsSettings": {
+    "fs_write": {
+      "allowedPaths": ["docs/architecture/**"]
+    }
+  }
+}
